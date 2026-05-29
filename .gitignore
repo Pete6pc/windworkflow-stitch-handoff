@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vite/
+*.log
+data/
+exports/
+logs/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+config.json
+.env
+.env.*
+coverage/
